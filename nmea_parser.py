@@ -2,7 +2,8 @@ import csv
 import sys
 import math
 import matplotlib
-matplotlib.use('MacOSX')
+if not os.environ.get("MPLBACKEND") and sys.platform == "darwin":
+    matplotlib.use("MacOSX")
 
 import pynmea2
 import matplotlib.pyplot as plt
@@ -240,3 +241,5 @@ if __name__ == "__main__":
         ref_rad = None
 
     analyze_and_plot(log_path, static_range=static_range, ref_radius=ref_rad, only_fix_sko=only_fix)
+"""source ~/venv/bin/activate
+python nmea_parser.py"""
