@@ -8,7 +8,7 @@ import time
 import serial
 from serial.tools import list_ports
 
-NTRIP_HOST = "rtcm.smartrtknet.ru"
+NTRIP_HOST = "rtcm.smartnetrtk.ru"
 NTRIP_PORT = 8007
 NTRIP_MOUNTPOINT = ""  # пусто -> интерактивный выбор из SOURCETABLE
 NTRIP_USER = "fenerllil"
