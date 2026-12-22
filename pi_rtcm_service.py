@@ -8,13 +8,13 @@ import time
 import serial
 from serial.tools import list_ports
 
-NTRIP_HOST = "rtk.smartrtknet.ru"
+NTRIP_HOST = "rtcm.smartrtknet.ru"
 NTRIP_PORT = 8007
 NTRIP_MOUNTPOINT = ""  # пусто -> интерактивный выбор из SOURCETABLE
 NTRIP_USER = "fenerllil"
 NTRIP_PASS = "SevaLexa"
 
-UM982_BAUD = 115200
+UM982_BAUD = 230400
 FIX_NAMES = {"0": "NO_FIX", "1": "SINGLE", "2": "DGPS", "4": "RTK_FIX", "5": "RTK_FLOAT"}
 
 
